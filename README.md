@@ -9,11 +9,21 @@ Ab Version 1.10.0 liegen neue Spieldaten in `%APPDATA%\Boundless\Minecraft`. Des
 ## Erste Schritte
 
 1. Lade das [aktuelle Windows-Paket](https://github.com/minecaftrust/rust/releases/latest) herunter, entpacke es und öffne **Boundless.exe**. Die Anleitung findest du in **Start.txt**.
-2. Wähle **Konto prüfen** und bestätige deine eigene Anmeldung bei Microsoft. Teile den Code mit niemandem. Boundless prüft dein Minecraft-Java-Profil, ohne das Spiel zu installieren oder zu starten. Kauf und Abonnement werden dabei nicht unterschieden. Beim Umstieg ist eine neue Anmeldung nötig. Nur mit **Auf diesem PC angemeldet bleiben** speichert Boundless die Sitzung über das Schließen hinaus.
+2. Wähle **Konto prüfen** und bestätige deine eigene Anmeldung bei Microsoft. Teile den Code mit niemandem. Boundless prüft dein Minecraft-Java-Profil, ohne das Spiel zu installieren oder zu starten. Kauf und Abonnement werden dabei nicht unterschieden. Beim Umstieg von 1.9.x ist eine neue Anmeldung nötig. Nur mit **Auf diesem PC angemeldet bleiben** speichert Boundless die Sitzung über das Schließen hinaus.
 3. Wähle dein vorhandenes Profil oder ziehe eine Modpack-ZIP oder .mrpack-Datei auf **Instanzen**. Boundless erkennt die Minecraft-Version und den Modloader aus den Paketangaben. Über **Instanzen → Aus CurseForge** kannst du ein installiertes Profil übernehmen.
 4. Klicke nach der Installation auf **Spielen**. Der offizielle Launcher kann geschlossen bleiben.
 
 Du brauchst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition. NeoForge 1.21.1 verwendet Java 21. Minecraft und persönliche Spieldaten sind im Download nicht enthalten.
+
+## RAM beim Direktstart
+
+Unter **Startprofile** stellst du das RAM-Limit pro Instanz ein. Ab 1.11.0 zeigt eine Vorschau, mit wie viel Speicher Java bei der aktuellen Auslastung starten würde. Bei einem Limit von 8192 MB und genug freiem RAM startet Java zum Beispiel mit 4096 MB und kann den Spielspeicher bis auf 8192 MB vergrößern. Lass auch Platz für Windows, Grafik und andere Programme.
+
+## Fehlende Pack-Dateien ergänzen
+
+Neue Importe übernehmen mehr Konfigurationen, Quests, Skripte und Ressourcen. Client-Vorgaben haben Vorrang. Verwende nur vertrauenswürdige Modpacks. Mods und Skripte können beim Spielstart Code ausführen.
+
+Für eine bestehende Instanz beendest du das Spiel und wählst **Instanzen → Pack ergänzen**. Öffne das ursprüngliche Archiv oder den Profilordner derselben Version. Boundless vergleicht die Mod-Dateien und ergänzt fehlende unterstützte Pack-Inhalte. Vorhandene Einstellungen und Welten bleiben erhalten. Deaktivierte Mods bleiben aus. Bei abweichenden Mods kannst du das Pack als neue Instanz importieren.
 
 ## Optionale Rust-Grafik
 
