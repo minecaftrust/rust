@@ -1,6 +1,6 @@
 # Minecraft Boundless
 
-Mit Minecraft Boundless 1.21.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
+Mit Minecraft Boundless 1.22.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
 
 ## Eigener Spielordner
 
@@ -18,6 +18,8 @@ Unter **Ordner → Bisherige .minecraft → Ordner verwenden** kannst du deine f
 ## Modpacks erneut importieren
 
 Eine ZIP- oder .mrpack-Datei kann erneut importiert werden, auch wenn ein alter Instanzordner fehlt. Der Launcher vergibt bei Namenskonflikten automatisch den nächsten freien Zusatz wie (2) oder (3). Vorhandene Einträge bleiben erhalten. Passende Mod-, Ressourcen- und Shaderarchive aus dem gewählten Spielordner und seinen verfügbaren Instanzen werden bei identischer Größe und SHA-512-Prüfsumme wiederverwendet.
+
+Seit 1.22.0 lädt der Launcher bis zu sechs Dateien gleichzeitig und wiederholt unterbrochene Downloads automatisch. Scheitert ein Import trotzdem, bleiben fertige Dateien bis zu 14 Tage unter **%APPDATA%\Boundless\Downloads** gespeichert. Mit **Erneut versuchen** lädt der Launcher nur die fehlenden Dateien. Nach einem erfolgreichen Import wird der Zwischenspeicher geleert.
 
 ## Java 21 für Installation, Spielstart und Grafik
 
@@ -58,6 +60,10 @@ Unter **Spieleinstellungen → Grafik → Mein Profil** speichert **Meine Spielw
 - Die Alternative muss in der Wiederholung auf derselben GPU identische Farb- und Tiefenproben liefern. Die Zeitgrenze für 95 % der Testbilder muss um mindestens 10 % sinken. Der Median darf höchstens 3 % und die mittlere Zeit höchstens 2 % steigen. Bei unklaren Ergebnissen bleibt der Treiberstandard aktiv. Die Auswahl betrifft nur den gestarteten Prozess.
 - Das Ergebnis gilt lokal für höchstens 14 Tage pro Windows-Benutzer, Instanz und Grafikmodus. Eine andere erkannte GPU, Auflösung, Monitorfrequenz oder Sichtweite löst eine erneute Messung aus. Ein fehlgeschlagener Test blockiert den Spielstart nicht. Mit **GPU optimieren** kannst du den Test sofort wiederholen, etwa nach einem Treiberwechsel.
 - Du kannst die Treiberautomatik jederzeit pro Grafikmodus ausschalten. Dann enden auch die lokalen Weltmessungen. Sie arbeitet unabhängig von der optionalen Rust-Grafik.
+
+### Hinweis bei zu niedriger Bildrate
+
+Seit 1.22.0 bewertet Boundless DirectX 12 und Vulkan anhand der letzten Weltmessung. Liegt der Durchschnitt unter 25 FPS oder dauern mehr als die Hälfte der Bilder länger als 50 ms, schlägt der Launcher nach dem Spiel einen anderen Modus vor. Das ist der schnellere gemessene Modus oder OpenGL. Der Vorschlag steht auch unter **Spieleinstellungen → Grafik**. Erst deine Bestätigung ändert die Auswahl.
 
 ### Bildzeiten in der Welt
 
