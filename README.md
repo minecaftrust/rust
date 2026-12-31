@@ -1,6 +1,6 @@
-# Boundless für Minecraft Java
+# Minecraft Boundless
 
-Boundless ist ein unabhängiger Windows-Launcher für Minecraft Java. Du kannst Modpacks installieren, getrennte Instanzen verwalten und direkt spielen.
+Minecraft Boundless ist ein unabhängiger Windows-Launcher für Minecraft Java. Du kannst Modpacks installieren, getrennte Instanzen verwalten und direkt spielen.
 
 **Umstieg von Grenzenlos oder Boundless 1.9.x**
 
@@ -9,8 +9,8 @@ Ab Version 1.10.0 liegen neue Spieldaten in `%APPDATA%\Boundless\Minecraft`. Des
 ## Erste Schritte
 
 1. Lade das [aktuelle Windows-Paket](https://github.com/minecaftrust/rust/releases/latest) herunter, entpacke es und öffne **Boundless.exe**. Die Anleitung findest du in **Start.txt**.
-2. Wähle **Konto prüfen** und bestätige deine eigene Anmeldung bei Microsoft. Teile den Code mit niemandem. Boundless prüft dein Minecraft-Java-Profil, ohne das Spiel zu installieren oder zu starten. Kauf und Abonnement werden dabei nicht unterschieden. Beim Umstieg von 1.9.x ist eine neue Anmeldung nötig. Nur mit **Auf diesem PC angemeldet bleiben** speichert Boundless die Sitzung über das Schließen hinaus.
-3. Wähle dein vorhandenes Profil oder ziehe eine Modpack-ZIP oder .mrpack-Datei auf **Instanzen**. Boundless erkennt die Minecraft-Version und den Modloader aus den Paketangaben. Über **Instanzen → Aus CurseForge** kannst du ein installiertes Profil übernehmen.
+2. Wähle **Konto prüfen** und bestätige deine eigene Anmeldung bei Microsoft. Teile den Code mit niemandem. Der Launcher prüft dein Minecraft-Java-Profil, ohne das Spiel zu installieren oder zu starten. Kauf und Abonnement werden dabei nicht unterschieden. Beim Umstieg von 1.9.x ist eine neue Anmeldung nötig. Nur mit **Auf diesem PC angemeldet bleiben** speichert der Launcher die Sitzung über das Schließen hinaus.
+3. Wähle dein vorhandenes Profil oder ziehe eine Modpack-ZIP oder .mrpack-Datei auf **Instanzen**. Der Launcher erkennt die Minecraft-Version und den Modloader aus den Paketangaben. Über **Instanzen → Aus CurseForge** kannst du ein installiertes Profil übernehmen.
 4. Klicke nach der Installation auf **Spielen**. Der offizielle Launcher kann geschlossen bleiben.
 
 Du brauchst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition. NeoForge 1.21.1 verwendet Java 21. Minecraft und persönliche Spieldaten sind im Download nicht enthalten.
@@ -23,7 +23,13 @@ Unter **Startprofile** stellst du das RAM-Limit pro Instanz ein. Ab 1.11.0 zeigt
 
 Neue Importe übernehmen mehr Konfigurationen, Quests, Skripte und Ressourcen. Client-Vorgaben haben Vorrang. Verwende nur vertrauenswürdige Modpacks. Mods und Skripte können beim Spielstart Code ausführen.
 
-Für eine bestehende Instanz beendest du das Spiel und wählst **Instanzen → Pack ergänzen**. Öffne das ursprüngliche Archiv oder den Profilordner derselben Version. Boundless vergleicht die Mod-Dateien und ergänzt fehlende unterstützte Pack-Inhalte. Vorhandene Einstellungen und Welten bleiben erhalten. Deaktivierte Mods bleiben aus. Bei abweichenden Mods kannst du das Pack als neue Instanz importieren.
+Für eine bestehende Instanz beendest du das Spiel und wählst **Instanzen → Pack ergänzen**. Öffne das ursprüngliche Archiv oder den Profilordner derselben Version. Minecraft Boundless vergleicht die Mod-Dateien und ergänzt fehlende unterstützte Pack-Inhalte. Vorhandene Einstellungen und Welten bleiben erhalten. Deaktivierte Mods bleiben aus. Bei abweichenden Mods kannst du das Pack als neue Instanz importieren.
+
+## BSL und Distant Horizons
+
+Bei niedrigen FPS mit beiden Erweiterungen kannst du ab 1.12.0 die normale Sichtweite unabhängig von der Fernsicht testen. Notiere dir die bisherige Sichtweite. Wähle **Spieleinstellungen → Grafik → Voreinstellung wählen → BSL + Distant Horizons**. Dadurch sinkt die normale Sichtweite auf höchstens 8 Chunks. Kleinere Werte, das BSL-Profil und die Fernsicht von Distant Horizons bleiben erhalten. Die Rust-Grafik kann ausgeschaltet bleiben.
+
+Ohne Live-Verbindung beende zuerst das Spiel, wähle die Voreinstellung, klicke auf **Speichern** und starte die Instanz erneut. Vergleiche die FPS mit F3 vor und nach der Änderung am gleichen Ort mit derselben Blickrichtung. Warte jeweils, bis die Welt geladen ist.
 
 ## Optionale Rust-Grafik
 
@@ -34,5 +40,3 @@ Beim Direktstart ist die Rust-Grafik standardmäßig aus. Für NeoForge 1.21.1 u
 Ab Version 1.6.0 kann der Launcher beim Öffnen die aktuelle stabile Version laden. Öffne ihn nach dem Download erneut oder wähle **Updates → Jetzt neu starten**. Falls der Abruf bei einer älteren Version abbricht, entpacke das aktuelle Windows-Paket in einen neuen Ordner und öffne **Boundless.exe**.
 
 Die Automatik lässt sich unter **Updates** abschalten. Die App prüft die signierte Versionsdatei und die Prüfsumme der EXE. Die Windows-EXE hat kein Authenticode-Zertifikat.
-
-Für den Direktstart verwendet Boundless [PortableMC 5.0.6](https://github.com/theorzr/portablemc/releases/tag/v5.0.6). Die Lizenz liegt dem Spielerpaket bei.
