@@ -25,6 +25,16 @@ Neue Importe übernehmen mehr Konfigurationen, Quests, Skripte und Ressourcen. C
 
 Für eine bestehende Instanz beendest du das Spiel und wählst **Instanzen → Pack ergänzen**. Öffne das ursprüngliche Archiv oder den Profilordner derselben Version. Minecraft Boundless vergleicht die Mod-Dateien und ergänzt fehlende unterstützte Pack-Inhalte. Vorhandene Einstellungen und Welten bleiben erhalten. Deaktivierte Mods bleiben aus. Bei abweichenden Mods kannst du das Pack als neue Instanz importieren.
 
+## DirectX 12 über Mesa (experimentell)
+
+OpenGL bleibt der Standard. Ab 1.13.0 kannst du für den Direktstart von Minecraft Java 1.20.5, 1.20.6 und 1.21.x mit Java 21 x64 und LWJGL 3.3.3 einen zweiten Grafikmodus testen. Mesa übersetzt die OpenGL-Aufrufe des Spiels in Direct3D 12. Die Rust-Grafik bleibt separat einstellbar.
+
+1. Beende das Spiel, wähle deine installierte Instanz und öffne **Spieleinstellungen → Grafik → DirectX 12 testen**.
+2. Bestätige den Download von [Mesa 26.3.3](https://github.com/pal1000/mesa-dist-win/releases/tag/26.3.3) (ca. 63 MB). Für die Offline-Einrichtung kannst du über **Aus Datei** das Originalarchiv **mesa3d-26.3.3-release-msvc.7z** wählen. Der Launcher prüft das Paket und testet die Grafikkarte mit einem Shader.
+3. Nach erfolgreichem Test gilt der Modus ab dem nächsten Direktstart dieser Instanz. Prüfe mit F3, ob der Renderer D3D12 und deine Grafikkarte anzeigt. Über **OpenGL verwenden** wechselst du bei geschlossenem Spiel zurück.
+
+Voraussetzung ist eine GPU mit aktuellem Treiber und mindestens OpenGL 4.5 über Direct3D 12. Der Test prüft die Grafikausgabe. Ob alle Mods und Shader zusammen funktionieren und wie viele FPS du erreichst, hängt vom jeweiligen System und Modpack ab. [Sodium](https://github.com/CaffeineMC/sodium) unterstützt OpenGL-Übersetzungsschichten offiziell nicht.
+
 ## BSL und Distant Horizons
 
 Bei niedrigen FPS mit beiden Erweiterungen kannst du ab 1.12.0 die normale Sichtweite unabhängig von der Fernsicht testen. Notiere dir die bisherige Sichtweite. Wähle **Spieleinstellungen → Grafik → Voreinstellung wählen → BSL + Distant Horizons**. Dadurch sinkt die normale Sichtweite auf höchstens 8 Chunks. Kleinere Werte, das BSL-Profil und die Fernsicht von Distant Horizons bleiben erhalten. Die Rust-Grafik kann ausgeschaltet bleiben.
