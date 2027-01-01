@@ -1,12 +1,12 @@
 # Minecraft Boundless
 
-Mit Minecraft Boundless 1.22.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
+Mit Minecraft Boundless 1.32.2 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
 
 ## Eigener Spielordner
 
 Minecraft Boundless speichert seine Daten unter **%APPDATA%\Boundless**. Der Unterordner **Minecraft** enthält die Spieldaten. Eine leere Instanzliste beim Umstieg ist normal. Die bisherigen Welten, Mods und Profile bleiben an ihrem alten Ort.
 
-Unter **Ordner → Bisherige .minecraft → Ordner verwenden** kannst du deine frühere Installation auswählen. Ab dann liest und speichert Minecraft Boundless Spieldaten dort. Über **Standardordner → Ordner verwenden** wechselst du zurück. Dateien werden beim Wechsel weder kopiert noch gelöscht.
+Unter **Mehr → Ordner → Bisherige .minecraft → Ordner verwenden** kannst du deine frühere Installation auswählen. Ab dann liest und speichert Minecraft Boundless Spieldaten dort. Über **Standardordner → Ordner verwenden** wechselst du zurück. Dateien werden beim Wechsel weder kopiert noch gelöscht.
 
 ## Konto prüfen und spielen
 
@@ -21,11 +21,78 @@ Eine ZIP- oder .mrpack-Datei kann erneut importiert werden, auch wenn ein alter 
 
 Seit 1.22.0 lädt der Launcher bis zu sechs Dateien gleichzeitig und wiederholt unterbrochene Downloads automatisch. Scheitert ein Import trotzdem, bleiben fertige Dateien bis zu 14 Tage unter **%APPDATA%\Boundless\Downloads** gespeichert. Mit **Erneut versuchen** lädt der Launcher nur die fehlenden Dateien. Nach einem erfolgreichen Import wird der Zwischenspeicher geleert.
 
+## Entdecken: Mods, Shader und Modpacks von Modrinth
+
+Seit 1.32.0 durchsuchst du unter **Entdecken** das Angebot von Modrinth direkt im Launcher. Fertige Modpacks legt **Installieren** als eigene Instanz an. Bei Mods, Ressourcenpaketen und Shadern wählst du oben, zu welcher Instanz sie kommen sollen. Es erscheinen nur Mods und Shader für die passende Minecraft-Version. Benötigte Mods kommen automatisch dazu. Verträgt sich eine Mod laut Modrinth nicht mit einer vorhandenen, fragt der Launcher vorher nach. Jede Datei wird mit ihrer Prüfsumme kontrolliert.
+
+## Eigenes Modpack bauen und weitergeben
+
+1. Wähle **Modpack bauen → Neues Modpack**, einen Namen, die Minecraft-Version und den Modloader.
+2. Füge über **Mods suchen** Mods hinzu. Eigene .jar-Dateien legst du in den Ordner **mods** der Instanz.
+3. Klicke auf **Installieren**, starte das Modpack einmal und prüfe, ob alles läuft.
+4. Vergib eine Versionsnummer und klicke auf **Modpack speichern**. Du bekommst eine .mrpack-Datei.
+
+Die Datei lässt sich in Boundless und in der Modrinth App öffnen. Deine Mitspieler brauchen Boundless also nicht. In der Modrinth App legen sie eine neue Instanz aus der Datei an. In Boundless ziehen sie die Datei auf **Instanzen**.
+
+Dateien, die Modrinth kennt, stehen nur als Verweis im Paket und werden beim Installieren von dort geladen. Alle anderen liegen direkt im Paket. Der Launcher nennt sie nach dem Speichern. Gib sie nur weiter, wenn die Ersteller das erlauben. Welten, Serverliste, Protokolle und Anmeldedaten kommen nie mit hinein.
+
 ## Java 21 für Installation, Spielstart und Grafik
 
-Unter **Ordner → Java-Laufzeit** siehst du die erkannte Version und den Pfad. Boundless sucht in den eigenen Laufzeiten, in bekannten Launcher- und Java-Ordnern, den Windows-Installationsdaten und unter anderem in JAVA_HOME und PATH. Für Java-21-Instanzen verwendet Boundless dieselbe geprüfte x64-Laufzeit für Installation, Direktstart und Grafiktest. Eine ältere Java-Version im Suchpfad blockiert die Suche nach Version 21 nicht.
+Unter **Mehr → Ordner → Java-Laufzeit** siehst du die erkannte Version und den Pfad. Boundless sucht in den eigenen Laufzeiten, in bekannten Launcher- und Java-Ordnern, den Windows-Installationsdaten und unter anderem in JAVA_HOME und PATH. Für Java-21-Instanzen verwendet Boundless dieselbe geprüfte x64-Laufzeit für Installation, Direktstart und Grafiktest. Eine ältere Java-Version im Suchpfad blockiert die Suche nach Version 21 nicht.
 
 Mit **Java 21 wählen** kannst du bei Bedarf im bin-Ordner einer vollständigen lokalen Java-21-Installation java.exe oder javaw.exe auswählen. **Automatisch suchen** entfernt die manuelle Auswahl. Spiele für andere Java-Versionen behalten ihre jeweilige Laufzeit. Java 8, 17 oder 25 allein erfüllt die Anforderung für die Java-21-Grafiktests nicht.
+
+## Grafikstil wählen und FPS vergleichen
+
+Seit 1.23.0 stehen unter **Spieleinstellungen → Grafik** oben drei Grafikstile. Starte die Instanz vorher einmal und beende das Spiel.
+
+| Stil | Shader (Iris) | Sichtweite | Für wen |
+| --- | --- | --- | --- |
+| **Mehr FPS** | aus | höchstens 10 Chunks, mit Distant Horizons 8, auf alten PCs 6 | höchste Bildrate |
+| **Ausgewogen** | an, bei BSL 10.1.1 mit Schatten und einfachem Himmel | 12 Chunks, mit Distant Horizons 8 | guter Mittelweg |
+| **Schöne Grafik** | an, bei BSL 10.1.1 mit Lichtstrahlen, Wolken, Spiegelungen und bewegtem Wasser | 16 Chunks, mit Distant Horizons 12 | beste Optik |
+
+Vor dem Speichern siehst du jede Änderung. Ein Stil passt auch Partikel, Wolken, Kreaturen, Distant Horizons und Immersive Railroading an. **Zurück zu meinen Werten** stellt die Grafikwerte von vor der ersten Optimierung wieder her. Bei anderen Shaderpaketen schaltet Boundless nur den Shader ein oder aus. Ohne Iris und Shaderpaket ändern sich nur die Minecraft- und Modwerte.
+
+**So vergleichst du:** Wähle einen Stil, spiele 30 Sekunden ohne Menü und beende Minecraft. Wiederhole das mit den anderen Stilen an derselben Stelle. Die Tabelle **Gemessene FPS in deiner Welt** zeigt die Werte je Stil für OpenGL, Vulkan und DirectX 12. Der schnellste Modus ist grün markiert. Drückst du dabei **F2**, erscheint dein Bildschirmfoto als Vorschaubild beim Stil. Änderst du im Spiel Grafikwerte, zählt die Messung zu **Eigene Werte**.
+
+Die Messung gibt es bei NeoForge 1.21.1. Sie zählt nur Bilder und bleibt auf deinem PC. Bei OpenGL schaltest du sie mit **FPS in der Welt messen** ab, bei Vulkan und DirectX 12 mit der Treiberautomatik. Einzelne Regler, Treiber und Grafikmodi findest du unter **Erweiterte Einstellungen**.
+
+### FPS-Test
+
+Seit 1.25.0 vergleicht der Launcher die Grafikmodi selbst im echten Spiel. Du brauchst NeoForge 1.21.1 und einen gespeicherten Server oder eine Einzelspielerwelt. Klicke auf **FPS-Test starten**, wähle den Ort und benutze Maus und Tastatur nicht, bis das Ergebnis erscheint. Minecraft öffnet und beendet sich nacheinander mit OpenGL, Vulkan und DirectX 12. Ein Durchlauf dauert ungefähr zwei bis drei Minuten. DirectX 12 wird zusätzlich mit einem zweiten Befehls-Thread von Mesa (mesa_glthread) getestet. Er bleibt nur eingeschaltet, wenn er mindestens 5 % schneller war.
+
+**Grafikkarte entlasten:** Hast du selbst DirectX 12 oder Vulkan gewählt und lief das Spiel damit zuletzt sehr langsam, bietet der Launcher seit 1.27.0 vor dem Start den schnelleren Modus an. Du kannst trotzdem mit deiner Wahl starten.
+
+**Alle Shaderpakete:** Seit 1.29.0 stellen „Ausgewogen“ und „Schöne Grafik“ jedes Paket im Ordner **shaderpacks** ein, das eigene Qualitätsstufen (Profile) mitbringt, zum Beispiel Complementary oder Photon. „Ausgewogen“ wählt die mittlere Stufe, auf schwächeren PCs die niedrige. „Schöne Grafik“ wählt die hohe Stufe. „Ausgewogen“ begrenzt außerdem die Schattenweite von Iris auf 5 Chunks. „Zurück zu meinen Werten“ stellt die alten Werte wieder her, spätere eigene Änderungen bleiben erhalten.
+
+**DirectX 12 mit Shadern:** Seit 1.30.0 bringt der Launcher eine eigene Fassung des DirectX-12-Übersetzers mit. Vorher wurden Eckpunktdaten von Shaderpaketen und Distant Horizons für jeden Geländeabschnitt auf dem Prozessor umgerechnet. Das erledigt jetzt die Grafikkarte. Vor jedem Start mit DirectX 12 prüft der Launcher die Fassung auf deiner Grafikkarte. Schlägt das fehl, nimmt er automatisch das bisherige Paket. Frühere DirectX-12-Messwerte gelten nicht mehr. Starte den FPS-Test deshalb neu.
+
+**DirectX 12 mit vielen Objekten:** Seit 1.31.0 braucht der Übersetzer für einzelne Objekte wie Züge, Gleise und Figuren deutlich weniger Prozessorzeit. Fertige Bilder gehen mit drei Puffern direkt an das Fenster. Auch hier gelten frühere DirectX-12-Messwerte nicht mehr. Starte den FPS-Test einmal neu und lass das Fenster dabei in derselben Größe.
+
+**Wenn DirectX 12 nur ruckelt:** Manche PCs vertragen die eigene Fassung nicht. Bis 1.32.0 nahm der Launcher dann stillschweigend das alte Paket, das mit Shadern oft nur 0 bis 2 FPS schafft. Seit 1.32.1 startet er in diesem Fall mit OpenGL und nennt den Grund. Am nächsten Tag versucht er es erneut. Im FPS-Test wird DirectX 12 dann übersprungen.
+
+Bis 1.32.1 konnte außerdem eine fehlgeschlagene Treiberabstimmung die schnelle Fassung sperren, obwohl sie funktionierte. Seit 1.32.2 entscheidet nur noch der Zeichentest. Das gilt für Grafikkarten aller Hersteller.
+
+**Laptops mit zwei Grafikeinheiten:** Läuft DirectX 12 oder Vulkan auf der schwächeren Einheit, weist der Launcher seit 1.32.2 beim Start darauf hin. Stelle dann in Windows unter **Einstellungen → System → Anzeige → Grafik** für Java **Hohe Leistung** ein.
+
+**Fehler melden:** Im Spielordner der Instanz liegt unter **logs** neben latest.log jetzt auch **boundless.txt**. Darin stehen Launcher-Version, Grafikmodus, Grafikkarte, Shader und Messwerte, aber keine Namen, Konten oder Serveradressen. Schick am besten beide Dateien.
+
+**DirectX 12 untersuchen:** Seit 1.28.0 gibt es dafür eine eigene Diagnose. Minecraft startet zweimal mit DirectX 12, schaltet nacheinander Anzeigen, Fernsicht und Shader aus und misst jedes Mal. Danach stellt der Launcher deine Einstellungen wieder her. Der Bericht enthält nur Messwerte und Namen von Programmteilen und bleibt auf deinem PC unter **%APPDATA%\Boundless\Grafikprofile**.
+
+**Auf dem Server messen:** Seit 1.26.0 kann der Test direkt auf einem gespeicherten Server laufen. Dein Spieler betritt ihn dabei mehrmals und bleibt an seiner Stelle stehen. Stell ihn vorher dorthin, wo es ruckelt.
+
+**FPS-Mods mit ausprobieren:** Ein zusätzlicher Durchlauf lädt ImmediatelyFast, FerriteCore und BadOptimizations in festen Versionen von Modrinth und prüft sie mit SHA-512. Die Mods laufen nur auf deinem PC. Der Launcher behält sie nur, wenn sie mindestens 3 % schneller waren. Sonst entfernt er sie wieder. Behaltene Mods löschst du mit **FPS-Mods entfernen**.
+
+In der Einzelspielerwelt benutzt der Test eine Kopie deiner neuesten Welt unter **saves/Boundless-FPS-Test** und löscht sie danach wieder. Deine eigene Welt und deine Grafikwerte bleiben unverändert. Anschließend schaltet sich die automatische Moduswahl ein.
+
+**DirectX 11** gibt es für Minecraft Java nicht. Das Spiel nutzt OpenGL. Das verwendete Mesa kann OpenGL nach DirectX 12 und Vulkan übersetzen, aber nicht nach DirectX 11.
+
+### Automatisch einstellen
+
+Seit 1.24.0 erkennt der Launcher Grafikkarte, Grafikspeicher, RAM, Prozessor und Bildschirm und empfiehlt einen passenden Stil. **Automatisch einstellen** zeigt dir die Änderungen und übernimmt sie nach deiner Bestätigung. Auf alten PCs reduziert **Mehr FPS** stärker. Mit Distant Horizons, mindestens acht Prozessorthreads und genug RAM schaltet ein Stil zusätzlich ZGC gegen kurze Ruckler ein.
+
+**Schnellsten Grafikmodus automatisch wählen** ist anfangs eingeschaltet. Standard ist OpenGL. Vulkan oder DirectX 12 nutzt der Launcher nur, wenn sie in deiner Welt mit demselben Stil, derselben Auflösung und Sichtweite mindestens 15 % schneller waren. Das gilt auch für Instanzen, bei denen vorher DirectX 12 eingestellt war. Wechselst du den Modus selbst, schaltet sich die Automatik für diese Instanz aus. Startet ein Modus fehlerhaft, bleibt der nächste Start bei OpenGL.
 
 ## Grafik speichern und wiederherstellen
 
@@ -129,13 +196,13 @@ Beende das Spiel. Wähle **Instanzen → Pack ergänzen** und öffne das ursprü
 
 ## RAM beim Direktstart
 
-Unter **Startprofile** legst du die Obergrenze für den Java-Spielespeicher fest. Ein leeres Feld verwendet 4096 MB. Minecraft Boundless berechnet den Startwert aus dem freien Speicher und dem RAM-Limit. Bei 8192 MB und genügend freiem RAM startet die Instanz beispielsweise mit 4096 MB. Java vergrößert den Speicher bei Bedarf. Der Prozess insgesamt kann mehr RAM als dieses Limit benötigen.
+Unter **Mehr → Startprofile** legst du die Obergrenze für den Java-Spielespeicher fest. Ein leeres Feld verwendet 4096 MB, auf PCs mit wenig RAM 2048 oder 3072 MB. Minecraft Boundless berechnet den Startwert aus dem freien Speicher und dem RAM-Limit. Bei 8192 MB und genügend freiem RAM startet die Instanz beispielsweise mit 4096 MB. Java vergrößert den Speicher bei Bedarf. Der Prozess insgesamt kann mehr RAM als dieses Limit benötigen.
 
 Die Vorschau bezieht sich auf den aktuellen Speicherstand. Beim Start ermittelt Minecraft Boundless den Wert erneut. Eine explizite gültige Vorgabe für den Startspeicher im bisherigen Profil hat Vorrang. Widersprüchliche Java-Speicherwerte aus der Umgebung werden nur für den gestarteten Prozess entfernt.
 
 ## Instanzen verwalten
 
-Name, RAM-Limit (anfangs 4096 MB) und Fenstergröße änderst du unter **Startprofile**. Für eine Instanz ohne Modpack öffne **Versionen**, aktualisiere die Liste und wähle **Neue Instanz**. Die Verfügbarkeit von Vanilla, NeoForge, Forge, Fabric und Quilt hängt von der jeweiligen Minecraft-Version ab. Bei einem abgebrochenen Download kannst du eine angelegte Instanz über **Installieren** fertigstellen.
+Name, RAM-Limit (anfangs 4096 MB) und Fenstergröße änderst du unter **Mehr → Startprofile**. Für eine Instanz ohne Modpack öffne **Mehr → Versionen**, aktualisiere die Liste und wähle **Neue Instanz**. Die Verfügbarkeit von Vanilla, NeoForge, Forge, Fabric und Quilt hängt von der jeweiligen Minecraft-Version ab. Bei einem abgebrochenen Download kannst du eine angelegte Instanz über **Installieren** fertigstellen.
 
 Jede Instanz hat eigene Welten, Mods und Einstellungen. Minecraft, Konten und Welten sind im Download nicht enthalten.
 
