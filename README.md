@@ -1,6 +1,6 @@
 # Minecraft Boundless
 
-Mit Minecraft Boundless 1.32.2 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
+Mit Minecraft Boundless 1.34.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
 
 ## Eigener Spielordner
 
@@ -11,9 +11,15 @@ Unter **Mehr → Ordner → Bisherige .minecraft → Ordner verwenden** kannst d
 ## Konto prüfen und spielen
 
 1. Entpacke das Windows-Paket aus dem [aktuellen Release](https://github.com/minecaftrust/rust/releases/latest) und öffne **Boundless.exe**.
-2. Über **Startmenü → Konto prüfen** kannst du unabhängig von einer Instanz dein Minecraft-Java-Profil bei Microsoft prüfen. Die Prüfung startet weder das Spiel noch eine Installation und unterscheidet Kauf und Abonnement nicht. Bestätige nur deine eigene Anmeldung und teile den Code mit niemandem.
+2. Über **Start → Konto prüfen** kannst du unabhängig von einer Instanz dein Minecraft-Java-Profil bei Microsoft prüfen. Die Prüfung startet weder das Spiel noch eine Installation und unterscheidet Kauf und Abonnement nicht. Bestätige nur deine eigene Anmeldung und teile den Code mit niemandem.
 3. Beim Umstieg von 1.9.x ist eine neue Anmeldung nötig. Ohne Häkchen endet die Anmeldung beim Schließen von Minecraft Boundless. Nur mit **Auf diesem PC angemeldet bleiben** speichert Minecraft Boundless die Sitzung für weitere Starts mit dem Windows-Benutzerschutz. Du kannst sie mit **Konto trennen** entfernen.
 4. Ziehe eine ZIP- oder .mrpack-Datei auf **Instanzen** oder wähle sie über **Neue Instanz** aus. Minecraft Boundless erkennt die Spielversion und den Modloader und startet die Installation. Fehlende Spieldateien, Java und Bibliotheken lädt es bei Bedarf herunter. Erst mit **Spielen** startet Minecraft.
+
+## Aufbau seit 1.34.0
+
+Oben stehen **Start**, **Grafik**, **Instanzen**, **Mods** und **Welten**. Steuerung, Ton und Rust-Grafik sind Reiter auf der Seite **Grafik**. Unter **Mehr** findest du Entdecken, Modpack bauen, Versionen, Startprofile, Sicherungen, Ordner und Updates.
+
+**Direkt beitreten** auf der Startseite startet das Spiel und betritt sofort deinen zuletzt benutzten Server aus der Serverliste. Weiter unten auf der Startseite stehen Startprofil, andere Instanzen und dein Konto.
 
 ## Modpacks erneut importieren
 
@@ -44,7 +50,7 @@ Mit **Java 21 wählen** kannst du bei Bedarf im bin-Ordner einer vollständigen 
 
 ## Grafikstil wählen und FPS vergleichen
 
-Seit 1.23.0 stehen unter **Spieleinstellungen → Grafik** oben drei Grafikstile. Starte die Instanz vorher einmal und beende das Spiel.
+Seit 1.23.0 stehen unter **Grafik** oben drei Grafikstile. Starte die Instanz vorher einmal und beende das Spiel.
 
 | Stil | Shader (Iris) | Sichtweite | Für wen |
 | --- | --- | --- | --- |
@@ -54,7 +60,7 @@ Seit 1.23.0 stehen unter **Spieleinstellungen → Grafik** oben drei Grafikstile
 
 Vor dem Speichern siehst du jede Änderung. Ein Stil passt auch Partikel, Wolken, Kreaturen, Distant Horizons und Immersive Railroading an. **Zurück zu meinen Werten** stellt die Grafikwerte von vor der ersten Optimierung wieder her. Bei anderen Shaderpaketen schaltet Boundless nur den Shader ein oder aus. Ohne Iris und Shaderpaket ändern sich nur die Minecraft- und Modwerte.
 
-**So vergleichst du:** Wähle einen Stil, spiele 30 Sekunden ohne Menü und beende Minecraft. Wiederhole das mit den anderen Stilen an derselben Stelle. Die Tabelle **Gemessene FPS in deiner Welt** zeigt die Werte je Stil für OpenGL, Vulkan und DirectX 12. Der schnellste Modus ist grün markiert. Drückst du dabei **F2**, erscheint dein Bildschirmfoto als Vorschaubild beim Stil. Änderst du im Spiel Grafikwerte, zählt die Messung zu **Eigene Werte**.
+**So vergleichst du:** Wähle einen Stil, spiele 30 Sekunden ohne Menü und beende Minecraft. Wiederhole das mit den anderen Stilen an derselben Stelle. Die Balken unter den drei Stilen zeigen die Werte für OpenGL, Vulkan und DirectX 12, der schnellste Modus steht oben. **Alle Messwerte** öffnet die Tabelle für alle Stile. Drückst du dabei **F2**, erscheint dein Bildschirmfoto als Vorschaubild beim Stil. Änderst du im Spiel Grafikwerte, zählt die Messung zu **Eigene Werte**.
 
 Die Messung gibt es bei NeoForge 1.21.1. Sie zählt nur Bilder und bleibt auf deinem PC. Bei OpenGL schaltest du sie mit **FPS in der Welt messen** ab, bei Vulkan und DirectX 12 mit der Treiberautomatik. Einzelne Regler, Treiber und Grafikmodi findest du unter **Erweiterte Einstellungen**.
 
@@ -66,15 +72,21 @@ Seit 1.25.0 vergleicht der Launcher die Grafikmodi selbst im echten Spiel. Du br
 
 **Alle Shaderpakete:** Seit 1.29.0 stellen „Ausgewogen“ und „Schöne Grafik“ jedes Paket im Ordner **shaderpacks** ein, das eigene Qualitätsstufen (Profile) mitbringt, zum Beispiel Complementary oder Photon. „Ausgewogen“ wählt die mittlere Stufe, auf schwächeren PCs die niedrige. „Schöne Grafik“ wählt die hohe Stufe. „Ausgewogen“ begrenzt außerdem die Schattenweite von Iris auf 5 Chunks. „Zurück zu meinen Werten“ stellt die alten Werte wieder her, spätere eigene Änderungen bleiben erhalten.
 
+Seit 1.33.0 vergrößert der Test das Spielfenster bei jedem Durchlauf auf dieselbe Größe. Nur so sind die Werte vergleichbar. Verändere das Fenster während des Tests nicht, sonst beginnt die Messung von vorn. Die Automatik richtet sich nach diesem Test und bleibt bei ihrer Wahl, auch wenn du später in einer anderen Fenstergröße spielst. **Starte den Test nach dem Update einmal neu.**
+
 **DirectX 12 mit Shadern:** Seit 1.30.0 bringt der Launcher eine eigene Fassung des DirectX-12-Übersetzers mit. Vorher wurden Eckpunktdaten von Shaderpaketen und Distant Horizons für jeden Geländeabschnitt auf dem Prozessor umgerechnet. Das erledigt jetzt die Grafikkarte. Vor jedem Start mit DirectX 12 prüft der Launcher die Fassung auf deiner Grafikkarte. Schlägt das fehl, nimmt er automatisch das bisherige Paket. Frühere DirectX-12-Messwerte gelten nicht mehr. Starte den FPS-Test deshalb neu.
 
 **DirectX 12 mit vielen Objekten:** Seit 1.31.0 braucht der Übersetzer für einzelne Objekte wie Züge, Gleise und Figuren deutlich weniger Prozessorzeit. Fertige Bilder gehen mit drei Puffern direkt an das Fenster. Auch hier gelten frühere DirectX-12-Messwerte nicht mehr. Starte den FPS-Test einmal neu und lass das Fenster dabei in derselben Größe.
+
+**Durchsichtiges Fenster mit Vulkan:** Auf manchen PCs schien im Fenstermodus der Desktop durch das Spiel. Seit 1.34.0 ist das Fenster immer undurchsichtig. Dafür ändert der Launcher im Mesa-Paket genau eine Stelle und prüft das Ergebnis mit SHA-256. Messwerte bleiben gültig, ein neuer Download ist nicht nötig.
 
 **Wenn DirectX 12 nur ruckelt:** Manche PCs vertragen die eigene Fassung nicht. Bis 1.32.0 nahm der Launcher dann stillschweigend das alte Paket, das mit Shadern oft nur 0 bis 2 FPS schafft. Seit 1.32.1 startet er in diesem Fall mit OpenGL und nennt den Grund. Am nächsten Tag versucht er es erneut. Im FPS-Test wird DirectX 12 dann übersprungen.
 
 Bis 1.32.1 konnte außerdem eine fehlgeschlagene Treiberabstimmung die schnelle Fassung sperren, obwohl sie funktionierte. Seit 1.32.2 entscheidet nur noch der Zeichentest. Das gilt für Grafikkarten aller Hersteller.
 
 **Laptops mit zwei Grafikeinheiten:** Läuft DirectX 12 oder Vulkan auf der schwächeren Einheit, weist der Launcher seit 1.32.2 beim Start darauf hin. Stelle dann in Windows unter **Einstellungen → System → Anzeige → Grafik** für Java **Hohe Leistung** ein.
+
+**Wenn eine Mod abstürzt:** Seit 1.33.0 liest der Launcher den Absturzbericht von Minecraft und nennt die Mod, in der der Fehler steckt. Dein Grafikmodus bleibt dabei eingestellt. Auch fehlenden Arbeitsspeicher erkennt er.
 
 **Fehler melden:** Im Spielordner der Instanz liegt unter **logs** neben latest.log jetzt auch **boundless.txt**. Darin stehen Launcher-Version, Grafikmodus, Grafikkarte, Shader und Messwerte, aber keine Namen, Konten oder Serveradressen. Schick am besten beide Dateien.
 
@@ -98,7 +110,7 @@ Seit 1.24.0 erkennt der Launcher Grafikkarte, Grafikspeicher, RAM, Prozessor und
 
 Auf der Startseite stehen die aktive Instanz und der Grafikmodus zusammen. Von dort erreichst du die Grafikeinstellungen, Instanzen, Mods und Welten direkt.
 
-1. Starte die gewünschte Instanz einmal, beende Minecraft und öffne **Spieleinstellungen → Grafik**. Bei unterstützten Direktstart-Instanzen findest du unter **Grafikmodus wechseln** die verfügbaren Grafik-APIs. Nach erfolgreicher Prüfung bleibt die Auswahl für diese Instanz gespeichert.
+1. Starte die gewünschte Instanz einmal, beende Minecraft und öffne **Grafik**. Bei unterstützten Direktstart-Instanzen findest du unter **Grafikmodus wechseln** die verfügbaren Grafik-APIs. Nach erfolgreicher Prüfung bleibt die Auswahl für diese Instanz gespeichert.
 2. **Alles speichern** oder **Strg+S** speichert Monitor, Vollbildauswahl, Profil, FPS-Limit, Mod- und Shaderauswahl, ZGC und die Spielwerte des Grafikreiters zusammen. Ein neuer GPU-Test entfällt. Wenn du ein anderes Leistungsprofil wählst, prüfe die Vorschau und bestätige mit **Übernehmen**. Manuell geänderte Regler haben Vorrang. Beim Verlassen der Seite kannst du offene Änderungen speichern oder verwerfen.
 3. **Vor jedem Direktstart wiederherstellen** ist zunächst ausgeschaltet. Schaltest du es ein und speicherst, merkt sich Boundless den aktuellen Stand. Bei späteren Direktstarts werden abweichende Grafikwerte der Instanz ersetzt. Das schließt unterstützte Einstellungen der ausgewählten Mods und von BSL ein. Nicht mehr verfügbare Bildschirmmodi und fehlende Mods werden übersprungen.
 4. **Jetzt wiederherstellen** lädt die gespeicherten Werte, solange das Spiel geschlossen ist. Um die Vorgaben zu aktualisieren, speichere erneut. Um die automatische Wiederherstellung zu beenden, schalte sie aus und speichere. **GPU zurücksetzen** deaktiviert sie ebenfalls.
@@ -107,7 +119,7 @@ Diese Funktion gilt für den Grafikreiter bei Instanzen mit Grafikmodus-Auswahl.
 
 ## Persönliche Grafikprofile
 
-Die Auswahl unter **Spieleinstellungen → Grafik → Mein Profil** wird pro Windows-Benutzer und Instanz lokal gespeichert. Jeder Spieler kann Monitor, Profil, FPS-Limit, Mod-Einstellungen, BSL-Schatten und ZGC selbst wählen. Bei DirectX 12 und Vulkan öffnet **Grafikmodus wechseln → Profilvorschau** den Profiltest. Erst **Übernehmen** speichert. Minecraft selbst liest die Spiel- und Mod-Einstellungen der jeweiligen Instanz. Wer einen Spielordner mit anderen teilt, teilt diese Dateien. Für voneinander unabhängige Spielwerte verwende getrennte Instanzen.
+Die Auswahl unter **Grafik → Erweiterte Einstellungen → Mein Profil** wird pro Windows-Benutzer und Instanz lokal gespeichert. Jeder Spieler kann Monitor, Profil, FPS-Limit, Mod-Einstellungen, BSL-Schatten und ZGC selbst wählen. Bei DirectX 12 und Vulkan öffnet **Grafikmodus wechseln → Profilvorschau** den Profiltest. Erst **Übernehmen** speichert. Minecraft selbst liest die Spiel- und Mod-Einstellungen der jeweiligen Instanz. Wer einen Spielordner mit anderen teilt, teilt diese Dateien. Für voneinander unabhängige Spielwerte verwende getrennte Instanzen.
 
 - **Automatisch** nutzt den Grafiktest. **Details**, **Ausgewogen** und **Leistung** wählen die Stufe direkt. Du kannst im Rahmen der ursprünglichen Werte wieder zu mehr Details wechseln.
 - **Ruckler reduzieren** begrenzt die Simulationsdistanz auf höchstens sechs Chunks. Bei aktivierten Mod-Einstellungen begrenzt es außerdem die Fernsicht und die Zahl der Distant-Horizons-Threads auf ein bis drei, abhängig vom Prozessor. Die Fernsicht kann langsamer nachladen. Ausgehend von „Unverändert“ schlägt das Profil ein Monitorlimit von höchstens 60 FPS vor. Passe es bei Bedarf an. Monitorlimits senken nur höhere Bildraten, feste Werte setzen das Limit direkt.
@@ -118,7 +130,7 @@ Die Auswahl unter **Spieleinstellungen → Grafik → Mein Profil** wird pro Win
 
 **Treiber automatisch abstimmen** ist für diese beiden Modi standardmäßig aktiv. Die Abstimmung läuft beim Direktstart ohne Rückfrage. Sie ändert keine Spiel- oder Moddateien. Auflösung, Sichtweite, FPS-Limit und Shader bleiben bestehen. So kannst du auch mit 3840 × 2160, BSL High und 32 Chunks spielen. Die tatsächlich erreichbare Bildrate hängt von Szene, Modpack und Hardware ab.
 
-Unter **Spieleinstellungen → Grafik → Mein Profil** speichert **Meine Spielwerte** nur deine eigenen Änderungen. Bei einer neuen Grafikauswahl unter DirectX 12 oder Vulkan ist dieses Profil voreingestellt. Bereits gespeicherte Spielwerte und Profile bleiben erhalten. Eine zuvor eingeschaltete Wiederherstellung beim Start kann weiterhin Änderungen im Spiel überschreiben.
+Unter **Grafik → Erweiterte Einstellungen → Mein Profil** speichert **Meine Spielwerte** nur deine eigenen Änderungen. Bei einer neuen Grafikauswahl unter DirectX 12 oder Vulkan ist dieses Profil voreingestellt. Bereits gespeicherte Spielwerte und Profile bleiben erhalten. Eine zuvor eingeschaltete Wiederherstellung beim Start kann weiterhin Änderungen im Spiel überschreiben.
 
 ### Was der Treibertest macht
 
@@ -130,7 +142,7 @@ Unter **Spieleinstellungen → Grafik → Mein Profil** speichert **Meine Spielw
 
 ### Hinweis bei zu niedriger Bildrate
 
-Seit 1.22.0 bewertet Boundless DirectX 12 und Vulkan anhand der letzten Weltmessung. Liegt der Durchschnitt unter 25 FPS oder dauern mehr als die Hälfte der Bilder länger als 50 ms, schlägt der Launcher nach dem Spiel einen anderen Modus vor. Das ist der schnellere gemessene Modus oder OpenGL. Der Vorschlag steht auch unter **Spieleinstellungen → Grafik**. Erst deine Bestätigung ändert die Auswahl.
+Seit 1.22.0 bewertet Boundless DirectX 12 und Vulkan anhand der letzten Weltmessung. Liegt der Durchschnitt unter 25 FPS oder dauern mehr als die Hälfte der Bilder länger als 50 ms, schlägt der Launcher nach dem Spiel einen anderen Modus vor. Das ist der schnellere gemessene Modus oder OpenGL. Der Vorschlag steht auch unter **Grafik**. Erst deine Bestätigung ändert die Auswahl.
 
 ### Bildzeiten in der Welt
 
@@ -160,9 +172,9 @@ Mit **GPU zurücksetzen** unter Grafik nimmst du die Optimierung für diese Inst
 
 ## Grafik vergleichen und Vulkan oder DirectX 12 testen
 
-Öffne **Spieleinstellungen → Grafik → Grafikmodus wechseln → Grafik vergleichen**. Der Launcher zeichnet eine Testlandschaft mit Texturen, Schatten und laufenden Geometrieänderungen in der angezeigten Testauflösung. Nach dem Aufwärmen zeigt er pro Modus die Grafikkarte, den Median und das 90. Perzentil aus elf Durchläufen. Für die Rangfolge zählt der Median zuzüglich eines Viertels des Abstands zum 90. Perzentil. Dieser Zuschlag ist auf 25 % des Medians begrenzt. Unter 10 % Unterschied der beiden besten Ergebnisse meldet Boundless keinen klaren Vorsprung. Je kürzer die Zeit, desto schneller war der isolierte Test. Das Ergebnis ist keine Messung der Bildrate im Spiel. Der Vergleich lässt die Auswahl unverändert.
+Öffne **Grafik → Erweiterte Einstellungen → Grafikmodus wechseln → Grafik vergleichen**. Der Launcher zeichnet eine Testlandschaft mit Texturen, Schatten und laufenden Geometrieänderungen in der angezeigten Testauflösung. Nach dem Aufwärmen zeigt er pro Modus die Grafikkarte, den Median und das 90. Perzentil aus elf Durchläufen. Für die Rangfolge zählt der Median zuzüglich eines Viertels des Abstands zum 90. Perzentil. Dieser Zuschlag ist auf 25 % des Medians begrenzt. Unter 10 % Unterschied der beiden besten Ergebnisse meldet Boundless keinen klaren Vorsprung. Je kürzer die Zeit, desto schneller war der isolierte Test. Das Ergebnis ist keine Messung der Bildrate im Spiel. Der Vergleich lässt die Auswahl unverändert.
 
-Für den Direktstart von Minecraft Java 1.20.5, 1.20.6 und 1.21.x mit Java 21 x64 und LWJGL 3.3.3 gibt es unter **Spieleinstellungen → Grafik → Grafikmodus wechseln** zwei experimentelle Optionen. **Vulkan testen** nutzt Mesa Zink zur Übersetzung der OpenGL-Aufrufe nach Vulkan. **DirectX 12 testen** verwendet Mesa mit Direct3D 12. OpenGL bleibt Standard. Die Rust-Grafik bleibt unabhängig davon einstellbar. Der offizielle Launcher bleibt unverändert.
+Für den Direktstart von Minecraft Java 1.20.5, 1.20.6 und 1.21.x mit Java 21 x64 und LWJGL 3.3.3 gibt es unter **Grafik → Erweiterte Einstellungen → Grafikmodus wechseln** zwei experimentelle Optionen. **Vulkan testen** nutzt Mesa Zink zur Übersetzung der OpenGL-Aufrufe nach Vulkan. **DirectX 12 testen** verwendet Mesa mit Direct3D 12. OpenGL bleibt Standard. Die Rust-Grafik bleibt unabhängig davon einstellbar. Der offizielle Launcher bleibt unverändert.
 
 Beende das Spiel vor dem Wechsel. Der Launcher prüft die Grafikkarte mit einem einfachen Shader und speichert die Auswahl bei Erfolg pro Instanz für den nächsten Direktstart. Über **OpenGL verwenden** wechselst du zurück. Falls Minecraft einen Fehler beim Beenden meldet oder der Grafiktest beim Start fehlschlägt, setzt der Launcher die Auswahl für den nächsten Start auf OpenGL zurück.
 
@@ -172,13 +184,13 @@ Die Messung erfordert unter Windows einen passenden Hardwaretreiber mit OpenGL 3
 
 ## BSL und Distant Horizons
 
-Für einen FPS-Vergleich mit beiden Erweiterungen wähle **Spieleinstellungen → Grafik → Voreinstellung wählen → BSL + Distant Horizons**. Die Option senkt die normale Sichtweite auf höchstens 8 Chunks. Kleinere Werte, dein BSL-Profil und die Fernsicht von Distant Horizons bleiben erhalten. Die Rust-Grafik kann ausgeschaltet bleiben.
+Für einen FPS-Vergleich mit beiden Erweiterungen wähle **Grafik → Erweiterte Einstellungen → Voreinstellung wählen → BSL + Distant Horizons**. Die Option senkt die normale Sichtweite auf höchstens 8 Chunks. Kleinere Werte, dein BSL-Profil und die Fernsicht von Distant Horizons bleiben erhalten. Die Rust-Grafik kann ausgeschaltet bleiben.
 
 Notiere vorher die ursprüngliche Sichtweite. Ohne Live-Verbindung beende das Spiel, klicke nach der Auswahl auf **Speichern** und starte die Instanz erneut. Vergleiche die FPS mit F3 am selben Ort mit gleicher Blickrichtung und identischem Shaderprofil, sobald die Welt geladen ist.
 
 ## Optionale Rust-Grafik
 
-Die Grafikerweiterung ist beim Direktstart standardmäßig aus. Wähle eine Instanz mit NeoForge 1.21.1 oder Vanilla 26.2. Bei geschlossenem Spiel kannst du unter **Spieleinstellungen → Rust-Grafik** zwischen **Beim Start laden** und **Beim Start nicht laden** wechseln. Jede Instanz behält ihre eigene Auswahl. Externe Mods und Shader werden getrennt verwaltet.
+Die Grafikerweiterung ist beim Direktstart standardmäßig aus. Wähle eine Instanz mit NeoForge 1.21.1 oder Vanilla 26.2. Bei geschlossenem Spiel kannst du unter **Grafik → Rust-Grafik** zwischen **Beim Start laden** und **Beim Start nicht laden** wechseln. Jede Instanz behält ihre eigene Auswahl. Externe Mods und Shader werden getrennt verwaltet.
 
 ## Modpacks und CurseForge
 
@@ -220,4 +232,4 @@ Ab Version 1.6.0 prüft Minecraft Boundless beim Öffnen die neueste stabile Ver
 
 Die Automatik lässt sich unter **Updates** abschalten. Die App prüft die signierte Versionsdatei und die Prüfsumme der EXE. Die Windows-EXE hat kein Authenticode-Zertifikat.
 
-Für den Direktstart verwendet Minecraft Boundless [PortableMC 5.0.6](https://github.com/theorzr/portablemc/releases/tag/v5.0.6). Die Lizenz liegt dem Spielerpaket bei.
+Für den Direktstart verwendet Minecraft Boundless [PortableMC 5.0.6](https://github.com/theorzr/portablemc/releases/tag/v5.0.6). Die Lizenz liegt dem Spielerpaket bei. Die Schrift [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) steht unter der [SIL Open Font License 1.1](https://openfontlicense.org).
