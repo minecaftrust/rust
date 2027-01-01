@@ -1,6 +1,6 @@
 # Minecraft Boundless
 
-Mit Minecraft Boundless 1.34.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
+Mit Minecraft Boundless 1.35.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
 
 ## Eigener Spielordner
 
@@ -17,7 +17,7 @@ Unter **Mehr → Ordner → Bisherige .minecraft → Ordner verwenden** kannst d
 
 ## Aufbau seit 1.34.0
 
-Oben stehen **Start**, **Grafik**, **Instanzen**, **Mods** und **Welten**. Steuerung, Ton und Rust-Grafik sind Reiter auf der Seite **Grafik**. Unter **Mehr** findest du Entdecken, Modpack bauen, Versionen, Startprofile, Sicherungen, Ordner und Updates.
+Oben stehen **Start**, **Grafik**, **Instanzen**, **Mods** und **Welten**. Steuerung, Ton und Rust-Grafik sind Reiter auf der Seite **Grafik**. Unter **Mehr** findest du Entdecken, Modpack bauen, Versionen, Startprofile, Sicherungen, Ordner sowie Updates & Neues.
 
 **Direkt beitreten** auf der Startseite startet das Spiel und betritt sofort deinen zuletzt benutzten Server aus der Serverliste. Weiter unten auf der Startseite stehen Startprofil, andere Instanzen und dein Konto.
 
@@ -228,8 +228,10 @@ Der Papierkorb wird nie automatisch geleert. Nur von Minecraft Boundless verwalt
 
 ## Automatische Updates
 
-Ab Version 1.6.0 prüft Minecraft Boundless beim Öffnen die neueste stabile Veröffentlichung und lädt neue Versionen im Hintergrund. Nach dem Download öffnest du die App erneut oder wählst **Updates → Jetzt neu starten**. Bei einem vorübergehenden Netzwerkfehler versucht Minecraft Boundless den Abruf einmal erneut. Die eigene Grafikmod wird nur bei aktiviertem Grafikstart aktualisiert.
+Seit 1.35.0 zeigt der Launcher nach jedem Update einmal, was sich geändert hat. Unter **Mehr → Updates & Neues** liest du die Änderungen aller Versionen nach, auch ohne Internet. Ist eine neue Version geladen, steht oben **Update bereit**. Ein Klick zeigt dir vor dem Neustart, was sie bringt.
 
-Die Automatik lässt sich unter **Updates** abschalten. Die App prüft die signierte Versionsdatei und die Prüfsumme der EXE. Die Windows-EXE hat kein Authenticode-Zertifikat.
+Ab Version 1.6.0 prüft Minecraft Boundless beim Öffnen die neueste stabile Veröffentlichung und lädt neue Versionen im Hintergrund. Nach dem Download öffnest du die App erneut oder wählst **Updates & Neues → Jetzt neu starten**. Bei einem vorübergehenden Netzwerkfehler versucht Minecraft Boundless den Abruf einmal erneut. Die eigene Grafikmod wird nur bei aktiviertem Grafikstart aktualisiert.
+
+Die Automatik lässt sich unter **Updates & Neues** abschalten. Die App prüft die signierte Versionsdatei und die Prüfsumme der EXE. Die Windows-EXE hat kein Authenticode-Zertifikat.
 
 Für den Direktstart verwendet Minecraft Boundless [PortableMC 5.0.6](https://github.com/theorzr/portablemc/releases/tag/v5.0.6). Die Lizenz liegt dem Spielerpaket bei. Die Schrift [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) steht unter der [SIL Open Font License 1.1](https://openfontlicense.org).
