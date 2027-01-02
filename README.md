@@ -1,6 +1,6 @@
 # Minecraft Boundless
 
-Mit Minecraft Boundless 1.36.2 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
+Mit Minecraft Boundless 1.37.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
 
 ## Eigener Spielordner
 
@@ -72,11 +72,19 @@ Vor dem Speichern siehst du jede Änderung. Ein Stil passt auch Partikel, Wolken
 
 **So vergleichst du:** Wähle einen Stil, spiele 30 Sekunden ohne Menü und beende Minecraft. Wiederhole das mit den anderen Stilen an derselben Stelle. Die Balken unter den drei Stilen zeigen die Werte für OpenGL, Vulkan und DirectX 12, der schnellste Modus steht oben. **Alle Messwerte** öffnet die Tabelle für alle Stile. Drückst du dabei **F2**, erscheint dein Bildschirmfoto als Vorschaubild beim Stil. Änderst du im Spiel Grafikwerte, zählt die Messung zu **Eigene Werte**.
 
-Die Messung gibt es bei NeoForge 1.21.1. Sie zählt nur Bilder und bleibt auf deinem PC. Bei OpenGL schaltest du sie mit **FPS in der Welt messen** ab, bei Vulkan und DirectX 12 mit der Treiberautomatik. Einzelne Regler, Treiber und Grafikmodi findest du unter **Erweiterte Einstellungen**.
+Die Messung gibt es seit 1.37.0 bei jeder Instanz. Bei NeoForge 1.21.1 läuft sie sofort, bei allen anderen Versionen nach dem ersten FPS-Test. Sie zählt nur Bilder und bleibt auf deinem PC. Bei OpenGL schaltest du sie mit **FPS in der Welt messen** ab, bei Vulkan und DirectX 12 mit der Treiberautomatik. Einzelne Regler, Treiber und Grafikmodi findest du unter **Erweiterte Einstellungen**.
+
+### Jede Instanz einzeln einstellen
+
+Seit 1.37.0 gelten Grafikstile, Grafikmodi und FPS-Test für alle Instanzen, egal welche Minecraft-Version und welcher Modloader. Oben rechts auf der Seite **Grafik** wählst du, welche Instanz du gerade einstellst. Jede behält ihre eigenen Werte.
+
+**Vulkan ab Minecraft 26.2:** Diese Versionen können selbst mit Vulkan zeichnen. Der Launcher stellt dafür die Option **Graphics API** im Spiel um und braucht kein Mesa. Änderst du sie im Spiel, übernimmt der Launcher deine Wahl. DirectX 12 läuft bei allen Versionen über Mesa und ist experimentell, besonders bei sehr alten Versionen mit vielen Mods.
+
+Während des FPS-Tests schaltet der Launcher VSync, das FPS-Limit und die Pause bei Inaktivität aus, damit die Werte stimmen. Danach gelten wieder deine Einstellungen.
 
 ### FPS-Test
 
-Seit 1.25.0 vergleicht der Launcher die Grafikmodi selbst im echten Spiel. Du brauchst NeoForge 1.21.1 und einen gespeicherten Server oder eine Einzelspielerwelt. Klicke auf **FPS-Test starten**, wähle den Ort und benutze Maus und Tastatur nicht, bis das Ergebnis erscheint. Minecraft öffnet und beendet sich nacheinander mit OpenGL, Vulkan und DirectX 12. Ein Durchlauf dauert ungefähr zwei bis drei Minuten. DirectX 12 wird zusätzlich mit einem zweiten Befehls-Thread von Mesa (mesa_glthread) getestet. Er bleibt nur eingeschaltet, wenn er mindestens 5 % schneller war.
+Seit 1.25.0 vergleicht der Launcher die Grafikmodi selbst im echten Spiel. Seit 1.37.0 geht das mit jeder Instanz. Du brauchst einen gespeicherten Server oder eine Einzelspielerwelt, vor Minecraft 1.20 einen gespeicherten Server. Klicke auf **FPS-Test starten**, wähle den Ort und benutze Maus und Tastatur nicht, bis das Ergebnis erscheint. Minecraft öffnet und beendet sich nacheinander mit OpenGL, Vulkan und DirectX 12. Ein Durchlauf dauert ungefähr zwei bis drei Minuten. DirectX 12 wird zusätzlich mit einem zweiten Befehls-Thread von Mesa (mesa_glthread) getestet. Er bleibt nur eingeschaltet, wenn er mindestens 5 % schneller war.
 
 **Grafikkarte entlasten:** Hast du selbst DirectX 12 oder Vulkan gewählt und lief das Spiel damit zuletzt sehr langsam, bietet der Launcher seit 1.27.0 vor dem Start den schnelleren Modus an. Du kannst trotzdem mit deiner Wahl starten.
 
@@ -156,7 +164,7 @@ Seit 1.22.0 bewertet Boundless DirectX 12 und Vulkan anhand der letzten Weltmess
 
 ### Bildzeiten in der Welt
 
-Spiele unter NeoForge 1.21.1 mit aktiver Treiberautomatik mindestens 30 Sekunden ohne Menü und beende das Spiel normal. Vergleiche dieselbe Strecke mit demselben Shader und bereits geladenen Chunks. Startseite und Grafikbereich zeigen die letzte gültige Messung pro Instanz und Grafikmodus. Bei einem zu kurzen Lauf bleibt die vorige Zusammenfassung stehen.
+Spiele mit aktiver Treiberautomatik mindestens 30 Sekunden ohne Menü und beende das Spiel normal. Vergleiche dieselbe Strecke mit demselben Shader und bereits geladenen Chunks. Startseite und Grafikbereich zeigen die letzte gültige Messung pro Instanz und Grafikmodus. Bei einem zu kurzen Lauf bleibt die vorige Zusammenfassung stehen.
 
 Die Anzeige enthält Durchschnitts-FPS, die Zeitgrenze für 95 % der Bilder und die Zahl der Bilder über 50 ms. Auflösung und eingestellte Sichtweite erscheinen, wenn sie während der Messung eindeutig erfasst wurden. Die gemeldete Java-Speicherbereinigungszeit kann parallele Arbeit enthalten und erlaubt keinen direkten Rückschluss auf die Ursache eines Rucklers. Die Messung ignoriert Menüs, Fokusverlust, die ersten fünf Sekunden nach einer Pause und Unterbrechungen über zwei Sekunden. Sie benötigt mindestens zehn aktive Messsekunden. Alle Zahlen bleiben lokal.
 
@@ -184,7 +192,7 @@ Mit **GPU zurücksetzen** unter Grafik nimmst du die Optimierung für diese Inst
 
 Öffne **Grafik → Erweiterte Einstellungen → Grafikmodus wechseln → Grafik vergleichen**. Der Launcher zeichnet eine Testlandschaft mit Texturen, Schatten und laufenden Geometrieänderungen in der angezeigten Testauflösung. Nach dem Aufwärmen zeigt er pro Modus die Grafikkarte, den Median und das 90. Perzentil aus elf Durchläufen. Für die Rangfolge zählt der Median zuzüglich eines Viertels des Abstands zum 90. Perzentil. Dieser Zuschlag ist auf 25 % des Medians begrenzt. Unter 10 % Unterschied der beiden besten Ergebnisse meldet Boundless keinen klaren Vorsprung. Je kürzer die Zeit, desto schneller war der isolierte Test. Das Ergebnis ist keine Messung der Bildrate im Spiel. Der Vergleich lässt die Auswahl unverändert.
 
-Für den Direktstart von Minecraft Java 1.20.5, 1.20.6 und 1.21.x mit Java 21 x64 und LWJGL 3.3.3 gibt es unter **Grafik → Erweiterte Einstellungen → Grafikmodus wechseln** zwei experimentelle Optionen. **Vulkan testen** nutzt Mesa Zink zur Übersetzung der OpenGL-Aufrufe nach Vulkan. **DirectX 12 testen** verwendet Mesa mit Direct3D 12. OpenGL bleibt Standard. Die Rust-Grafik bleibt unabhängig davon einstellbar. Der offizielle Launcher bleibt unverändert.
+Für den Direktstart gibt es unter **Grafik → Erweiterte Einstellungen → Grafikmodus wechseln** zwei experimentelle Optionen. **Vulkan testen** nutzt Mesa Zink zur Übersetzung der OpenGL-Aufrufe nach Vulkan. **DirectX 12 testen** verwendet Mesa mit Direct3D 12. OpenGL bleibt Standard. Die Rust-Grafik bleibt unabhängig davon einstellbar. Der offizielle Launcher bleibt unverändert.
 
 Beende das Spiel vor dem Wechsel. Der Launcher prüft die Grafikkarte mit einem einfachen Shader und speichert die Auswahl bei Erfolg pro Instanz für den nächsten Direktstart. Über **OpenGL verwenden** wechselst du zurück. Falls Minecraft einen Fehler beim Beenden meldet oder der Grafiktest beim Start fehlschlägt, setzt der Launcher die Auswahl für den nächsten Start auf OpenGL zurück.
 
