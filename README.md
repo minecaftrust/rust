@@ -1,6 +1,6 @@
 # Minecraft Boundless
 
-Mit Minecraft Boundless 1.35.0 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
+Mit Minecraft Boundless 1.36.2 installierst du Modpacks und startest Minecraft Java direkt. Der offizielle Launcher kann geschlossen bleiben. Du benötigst Windows 10 oder 11 (x64), .NET Framework 4.8, Internet und zum Spielen ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition.
 
 ## Eigener Spielordner
 
@@ -17,9 +17,19 @@ Unter **Mehr → Ordner → Bisherige .minecraft → Ordner verwenden** kannst d
 
 ## Aufbau seit 1.34.0
 
-Oben stehen **Start**, **Grafik**, **Instanzen**, **Mods** und **Welten**. Steuerung, Ton und Rust-Grafik sind Reiter auf der Seite **Grafik**. Unter **Mehr** findest du Entdecken, Modpack bauen, Versionen, Startprofile, Sicherungen, Ordner sowie Updates & Neues.
+Oben stehen **Start**, **Grafik**, **Instanzen**, **Mods** und **Welten**. Steuerung, Ton und Rust-Grafik sind Reiter auf der Seite **Grafik**. Unter **Mehr** findest du Entdecken, Modpack bauen, Versionen, Startprofile, Sicherungen, Ordner sowie Updates & Neues und Fehler melden.
 
 **Direkt beitreten** auf der Startseite startet das Spiel und betritt sofort deinen zuletzt benutzten Server aus der Serverliste. Weiter unten auf der Startseite stehen Startprofil, andere Instanzen und dein Konto.
+
+**Server-Anzeige (seit 1.36.2):** Solange die Startseite offen ist, fragt der Launcher alle 30 Sekunden deinen zuletzt benutzten Server, ob er online ist und wie viele spielen. Das ist dieselbe Abfrage wie in der Serverliste von Minecraft. Dein Konto wird dabei nicht übertragen.
+
+**Schnellerer Grafikmodus:** War im FPS-Test ein anderer Modus mindestens 25 % schneller als dein jetziger, zeigt die Startseite einen Hinweis. Du kannst ihn ausblenden, bis du den Test neu machst.
+
+## Fehler melden
+
+**Mehr → Fehler melden** legt eine ZIP-Datei auf deinen Desktop. Nach einem fehlgeschlagenen Start steht der Knopf auch direkt in der Meldung. Der Launcher verschickt nichts, du gibst die Datei selbst weiter.
+
+Darin sind: die letzten Spielprotokolle, Absturzberichte, die Liste deiner Mods, PC- und Grafikdaten und dein Text. Vorher entfernt der Launcher Anmeldedaten, Spielername, Windows-Name, Chat, E-Mail-, Server- und IP-Adressen. Protokolle fremder Mods können trotzdem einmal etwas Persönliches enthalten. Es sind normale Textdateien, du kannst sie vorher ansehen.
 
 ## Modpacks erneut importieren
 
